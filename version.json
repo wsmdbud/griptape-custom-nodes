@@ -1,0 +1,11 @@
+{
+  "name": "griptape-custom-nodes",
+  "version": "1.0.0",
+  "schema_version": "1",
+  "description": "Build and troubleshoot custom nodes for Griptape Nodes",
+  "skill_entry": "griptape-custom-nodes/SKILL.md",
+  "tested_engine": "0.55.x",
+  "tested_library_schema": "0.4.0",
+  "platforms": ["windows"],
+  "license": "MIT"
+}
