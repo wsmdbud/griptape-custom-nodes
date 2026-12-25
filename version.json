@@ -1,6 +1,6 @@
 {
   "name": "griptape-custom-nodes",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "schema_version": "1",
   "description": "Build and troubleshoot custom nodes for Griptape Nodes",
   "skill_entry": "griptape-custom-nodes/SKILL.md",
